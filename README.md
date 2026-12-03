@@ -114,7 +114,7 @@ x-api-key: YOUR_SECRET_API_KEY
   "email": "john@example.com",
   "source": "website",
   "budget": 750000,
-  "lookingFor": "2-bedroom apartment",
+  "looking_for": "2-bedroom apartment",
   "notes": "Interested in downtown properties"
 }
 ```
@@ -134,6 +134,13 @@ Example:
 ```http
 GET /api/leads?status=new&source=website&page=0&size=10
 ```
+
+## Deployment
+
+- Backend (Render): https://real-estate-leads-api.onrender.com
+- API Proxy (Vercel): https://real-estate-leads-api-pi.vercel.app
+
+All API endpoints are protected using the `x-api-key` header.
 
 ## Database
 
